@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=[{slug:`stillora`,icon:`/images/stillora.webp`,screen:null},{slug:`homecare`,icon:`/images/homecare.webp`,screen:`/images/homecare-screen.webp`},{slug:`lucky-wheel`,icon:`/images/lucky-wheel.webp`,screen:`/images/lucky-wheel-screen.webp`}];export{e as t};
